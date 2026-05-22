@@ -1,38 +1,80 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+/* Navigation */
+nav {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  background: #2c3e50;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-brand {
   color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 16px 0;
 }
 
-.App-link {
-  color: #61dafb;
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+nav li a {
+  display: block;
+  color: #bdc3c7;
+  padding: 18px 16px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.2s;
+  border-bottom: 3px solid transparent;
+}
+
+nav li a:hover {
+  color: white;
+  background: #34495e;
+}
+
+nav li a.active {
+  color: white;
+  border-bottom: 3px solid #3498db;
+  background: #34495e;
+}
+
+/* Main content */
+main {
+  flex: 1;
+  background: #f0f2f5;
+}
+
+/* Footer */
+.app-footer {
+  background: #2c3e50;
+  color: #bdc3c7;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
 }
